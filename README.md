@@ -2,6 +2,13 @@
 
 > **Material Expressive Look. Apple Fluid Feel.**
 
+> [!Warning]
+> Well I am offically leaving android development... it has been good with kotlin and gradle! 
+> Will this repo continue... sadly, no... It will be *Archived* (27 Nov 2:59 PM IST)!
+> Is It still okay to use... Yes, ofc you are allowed to use it with 0 issues for the next 3-2 years after which the dependencies will be depecrated and then it won't be okay to use!
+> Are you willing to take in this repository... Yes go ahead... contact [me](mailto:aarav.kharade1234@gmail.com)!
+
+
 A Jetpack Compose UI library that fuses Material Design's bold, expressive visual language with Apple's physics-driven interaction model. Every component *looks* Material Expressive and *feels* like Apple's Liquid Glass.
 
 [![](https://jitpack.io/v/Aarav90-cpu/Expressive-Glass.svg)](https://jitpack.io/#Aarav90-cpu/Expressive-Glass)
